@@ -1,0 +1,216 @@
+{
+  "scenario": {
+    "name": "quick",
+    "targetConnections": 500,
+    "durationSeconds": 60,
+    "socketBatchSize": 50,
+    "socketBatchDelayMs": 120,
+    "httpWorkers": 8,
+    "httpDelayMs": 80,
+    "matchmakingJoinCount": 150,
+    "messageRatePerSecond": 5,
+    "userPoolSize": 500,
+    "setupConcurrency": 12,
+    "baseUrl": "http://127.0.0.1:4000"
+  },
+  "startedAt": "2026-03-25T15:46:46.127Z",
+  "finishedAt": "2026-03-25T15:48:37.622Z",
+  "timing": {
+    "setupDurationSeconds": 51,
+    "loadDurationSeconds": 60,
+    "totalDurationSeconds": 111
+  },
+  "users": {
+    "poolSize": 500,
+    "setupConcurrency": 12
+  },
+  "socket": {
+    "attempted": 500,
+    "connected": 500,
+    "connectErrors": 0,
+    "disconnected": 500,
+    "connectSuccessRatePct": 100,
+    "activePeakLocal": 500,
+    "matchmakingJoinAttempts": 150,
+    "matchmakingCancels": 150,
+    "connectErrorReasons": {}
+  },
+  "http": {
+    "totalRequests": 3286,
+    "errors": 0,
+    "errorRatePct": 0,
+    "statusCounts": {
+      "200": 3286
+    },
+    "latencyMs": {
+      "p50": 28,
+      "p95": 71,
+      "p99": 845
+    }
+  },
+  "messaging": {
+    "sent": 534,
+    "blocked": 534,
+    "errors": 0
+  },
+  "health": {
+    "errors": 0,
+    "samples": [
+      {
+        "at": "2026-03-25T15:47:37.296Z",
+        "requestActive": 1,
+        "socketActive": 0,
+        "socketPeak": 0,
+        "queueDepth": 0,
+        "memoryRssBytes": 224059392,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 0
+      },
+      {
+        "at": "2026-03-25T15:47:42.389Z",
+        "requestActive": 9,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 237654016,
+        "dbPoolWaiting": 136,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:47:47.478Z",
+        "requestActive": 8,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 239947776,
+        "dbPoolWaiting": 94,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:47:52.498Z",
+        "requestActive": 7,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 243142656,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:47:57.511Z",
+        "requestActive": 1,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 244469760,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:48:02.543Z",
+        "requestActive": 5,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 246939648,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:48:07.552Z",
+        "requestActive": 5,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 252862464,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:48:12.573Z",
+        "requestActive": 5,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 258523136,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:48:17.581Z",
+        "requestActive": 2,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 264663040,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:48:22.603Z",
+        "requestActive": 4,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 270000128,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:48:27.608Z",
+        "requestActive": 1,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 270422016,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      },
+      {
+        "at": "2026-03-25T15:48:32.616Z",
+        "requestActive": 6,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 271593472,
+        "dbPoolWaiting": 0,
+        "matchmakingBackpressureSoft": 0,
+        "matchmakingBackpressureHard": 0,
+        "matchmakingAdaptiveScanUpdates": 29
+      }
+    ],
+    "peakSocketActiveFromServer": 502,
+    "peakDbPoolWaiting": 136,
+    "peakQueueDepth": 0,
+    "peakMatchmakingBackpressureSoft": 0,
+    "peakMatchmakingBackpressureHard": 0,
+    "peakServerRssBytes": 271593472
+  },
+  "loadGenerator": {
+    "peakRssBytes": 234168320,
+    "peakHeapUsedBytes": 91207752
+  },
+  "notes": []
+}

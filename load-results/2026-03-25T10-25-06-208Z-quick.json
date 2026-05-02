@@ -1,0 +1,177 @@
+{
+  "scenario": {
+    "name": "quick",
+    "targetConnections": 500,
+    "durationSeconds": 60,
+    "socketBatchSize": 50,
+    "socketBatchDelayMs": 120,
+    "httpWorkers": 8,
+    "httpDelayMs": 80,
+    "matchmakingJoinCount": 150,
+    "messageRatePerSecond": 5,
+    "userPoolSize": 500,
+    "setupConcurrency": 12,
+    "baseUrl": "http://127.0.0.1:4000"
+  },
+  "startedAt": "2026-03-25T10:23:19.879Z",
+  "finishedAt": "2026-03-25T10:25:06.203Z",
+  "timing": {
+    "setupDurationSeconds": 46,
+    "loadDurationSeconds": 60,
+    "totalDurationSeconds": 106
+  },
+  "users": {
+    "poolSize": 500,
+    "setupConcurrency": 12
+  },
+  "socket": {
+    "attempted": 500,
+    "connected": 500,
+    "connectErrors": 0,
+    "disconnected": 500,
+    "connectSuccessRatePct": 100,
+    "activePeakLocal": 500,
+    "matchmakingJoinAttempts": 150,
+    "matchmakingCancels": 150,
+    "connectErrorReasons": {}
+  },
+  "http": {
+    "totalRequests": 3502,
+    "errors": 0,
+    "errorRatePct": 0,
+    "statusCounts": {
+      "200": 3502
+    },
+    "latencyMs": {
+      "p50": 27,
+      "p95": 66,
+      "p99": 638
+    }
+  },
+  "messaging": {
+    "sent": 544,
+    "blocked": 544,
+    "errors": 0
+  },
+  "health": {
+    "errors": 0,
+    "samples": [
+      {
+        "at": "2026-03-25T10:24:05.885Z",
+        "requestActive": 1,
+        "socketActive": 0,
+        "socketPeak": 0,
+        "queueDepth": 0,
+        "memoryRssBytes": 153886720,
+        "dbPoolWaiting": 0
+      },
+      {
+        "at": "2026-03-25T10:24:11.058Z",
+        "requestActive": 9,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 235388928,
+        "dbPoolWaiting": 196
+      },
+      {
+        "at": "2026-03-25T10:24:16.091Z",
+        "requestActive": 9,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 240504832,
+        "dbPoolWaiting": 207
+      },
+      {
+        "at": "2026-03-25T10:24:21.100Z",
+        "requestActive": 1,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 246988800,
+        "dbPoolWaiting": 0
+      },
+      {
+        "at": "2026-03-25T10:24:26.110Z",
+        "requestActive": 2,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 254521344,
+        "dbPoolWaiting": 0
+      },
+      {
+        "at": "2026-03-25T10:24:31.119Z",
+        "requestActive": 4,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 260460544,
+        "dbPoolWaiting": 0
+      },
+      {
+        "at": "2026-03-25T10:24:36.143Z",
+        "requestActive": 6,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 267878400,
+        "dbPoolWaiting": 0
+      },
+      {
+        "at": "2026-03-25T10:24:41.147Z",
+        "requestActive": 1,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 273272832,
+        "dbPoolWaiting": 0
+      },
+      {
+        "at": "2026-03-25T10:24:46.165Z",
+        "requestActive": 3,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 279457792,
+        "dbPoolWaiting": 0
+      },
+      {
+        "at": "2026-03-25T10:24:51.176Z",
+        "requestActive": 4,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 286683136,
+        "dbPoolWaiting": 0
+      },
+      {
+        "at": "2026-03-25T10:24:56.187Z",
+        "requestActive": 4,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 292990976,
+        "dbPoolWaiting": 0
+      },
+      {
+        "at": "2026-03-25T10:25:01.202Z",
+        "requestActive": 5,
+        "socketActive": 502,
+        "socketPeak": 502,
+        "queueDepth": 0,
+        "memoryRssBytes": 300621824,
+        "dbPoolWaiting": 0
+      }
+    ],
+    "peakSocketActiveFromServer": 502,
+    "peakDbPoolWaiting": 207,
+    "peakServerRssBytes": 300621824
+  },
+  "loadGenerator": {
+    "peakRssBytes": 201371648,
+    "peakHeapUsedBytes": 78006416
+  },
+  "notes": []
+}
